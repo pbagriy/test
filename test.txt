@@ -4,4 +4,4 @@ test signed for real
 another one
 sign on new mac
 test edit
-line that needs to fxed
+line that needs to fixed
